@@ -15,7 +15,7 @@
   const CONFIG = {
     // 目标模型名称（支持部分匹配，不区分大小写）
     // 常见值：'Auto', 'Helium', 'Neon', 'Argon', 'Carbon'（Ultra）
-    targetModel: 'Argon',
+    targetModel: 'Neon',
 
     // 目标思考强度（支持中英文别名数组，命中其一即可；若不需要调整请设为 null）
     // 常见档位：['低', 'Low'] / ['中', 'Medium'] / ['高', 'High']
